@@ -1,0 +1,5 @@
+创建.env文件,在其中添加如下配置
+DB_HOST="数据库端口,mysql为3306"
+DB_USER="你的数据库用户名"
+DB_PASSWORD="你的数据库密码"
+DB_NAME="你的数据库名称"
